@@ -70,8 +70,7 @@ under Apache-2.0 and stays.
 The recipe builds an unsigned release (`PEPFIT_UNSIGNED=1`) for F-Droid to sign, compiles every Expo module from
 source (`expo.autolinking.android.buildFromSource` in `app/package.json`) and declares one anti-feature,
 `NonFreeAssets`: the pepfit logo and icon are reserved (see [TRADEMARKS.md](TRADEMARKS.md), which allows redistributing
-the unmodified app) and the app shows the logos of the services it connects to. Its Codeberg addresses are a proposal
-until the repository exists.
+the unmodified app) and the app shows the logos of the services it connects to.
 
 The app only talks to official, documented APIs (Whoop, Withings, Polar, with your own credentials) and to open data
 services (Open Food Facts, OpenStreetMap through Overpass and Photon, OpenFreeMap tiles). The Fitatu import of the Play

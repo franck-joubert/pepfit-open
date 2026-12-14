@@ -11,14 +11,14 @@ Categories:
 License: AGPL-3.0-only
 AuthorName: Franck Joubert
 AuthorEmail: open@pep.fit
-SourceCode: https://codeberg.org/pepfit/pepfit-open
-IssueTracker: https://codeberg.org/pepfit/pepfit-open/issues
-Changelog: https://codeberg.org/pepfit/pepfit-open/releases
+SourceCode: https://github.com/franck-joubert/pepfit-open
+IssueTracker: https://github.com/franck-joubert/pepfit-open/issues
+Changelog: https://github.com/franck-joubert/pepfit-open/releases
 
 AutoName: pepfit open
 
 RepoType: git
-Repo: https://codeberg.org/pepfit/pepfit-open.git
+Repo: https://github.com/franck-joubert/pepfit-open.git
 
 Builds:
   - versionName: 0.1.202
